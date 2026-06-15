@@ -1,6 +1,6 @@
 # collaborative-whiteboard
 
-Real-time collaborative whiteboard backend: **Spring Boot 3.3**, **JWT**, **MySQL**, **Redis**, **WebSocket + STOMP**, layered architecture (controller → service → repository → entity).
+Real-time collaborative whiteboard backend: **Spring Boot 3.3**, **JWT**, **MySQL**, **Redis**, **WebSocket + STOMP**, layered architecture (controller → service → repository → entity). FOR MULTIPLE USEER CAN DO A PAINT AT A SILGLE TIME
 
 ## Prerequisites
 
